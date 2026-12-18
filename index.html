@@ -4,212 +4,218 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#172554">
-<title>SpeakLoop · 영어 회화 암기</title>
+<title>SpeakLoop 2.0 · 실전 영어 훈련</title>
 <link rel="manifest" href="manifest.webmanifest">
 <style>
-:root{--navy:#172554;--blue:#2563eb;--sky:#eff6ff;--ink:#172033;--muted:#64748b;--line:#e2e8f0;--bg:#f8fafc;--green:#15803d;--red:#b91c1c}
+:root{--navy:#172554;--blue:#2563eb;--sky:#eff6ff;--ink:#172033;--muted:#64748b;--line:#e2e8f0;--bg:#f5f7fb;--green:#15803d;--red:#b91c1c;--amber:#92400e}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif}
-header{background:var(--navy);color:white;padding:20px max(18px,calc((100vw - 760px)/2));}
-.brand{font-size:20px;font-weight:800;letter-spacing:-.4px}.tag{font-size:12px;color:#cbd5e1;margin-top:3px}
-main{max-width:760px;margin:0 auto;padding:18px 16px 40px}
-.tabs{display:flex;gap:8px;overflow:auto;margin:0 0 16px}
-button,.tab{border:0;border-radius:12px;padding:12px 14px;font:inherit;font-weight:650;cursor:pointer}
-.tab{background:white;color:var(--muted);white-space:nowrap;border:1px solid var(--line)}
-.tab.active{background:var(--navy);color:white;border-color:var(--navy)}
-.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:14px;box-shadow:0 2px 10px #0f172a08}
-h1{font-size:23px;margin:0 0 6px}h2{font-size:18px;margin:0 0 14px}
-.muted{color:var(--muted);font-size:13px}.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
-select,input,textarea{width:100%;border:1px solid var(--line);border-radius:11px;padding:12px;font:inherit;background:white;color:var(--ink)}
-textarea{min-height:76px;resize:vertical}
-.field{margin:12px 0}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}
-.primary{background:var(--blue);color:white}.dark{background:var(--navy);color:white}.soft{background:var(--sky);color:#1d4ed8}.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}.plain{background:#f1f5f9;color:#334155}
-button:disabled{opacity:.45;cursor:not-allowed}
-.card-korean{font-size:25px;line-height:1.45;font-weight:800;letter-spacing:-.5px;margin:18px 0}
-.answer{font-size:21px;line-height:1.45;font-weight:750;color:#1d4ed8;margin:12px 0}
-.progress{height:7px;background:#e2e8f0;border-radius:20px;overflow:hidden;margin:12px 0}.progress>div{height:100%;background:#2563eb;width:0}
-.big{font-size:12px;color:var(--muted)}.stat{font-size:24px;font-weight:800}
-.hidden{display:none!important}.list-item{border-top:1px solid var(--line);padding:12px 0}.list-item:first-child{border-top:0}
-.list-item strong{display:block}.list-item small{color:var(--muted)}
-.pill{font-size:12px;background:#f1f5f9;border-radius:99px;padding:4px 8px;color:#475569}
-.notice{background:#fffbeb;border:1px solid #fde68a;color:#854d0e;padding:12px;border-radius:12px;font-size:13px;line-height:1.5}
-footer{text-align:center;color:var(--muted);font-size:12px;padding:12px}
-@media(min-width:620px){.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.card-korean{font-size:30px}}
+header{background:var(--navy);color:white;padding:18px max(16px,calc((100vw - 820px)/2));position:sticky;top:0;z-index:5}
+.brand{font-size:21px;font-weight:850}.tag{font-size:12px;color:#cbd5e1;margin-top:3px}
+main{max-width:820px;margin:0 auto;padding:14px 13px 42px}
+.tabs{display:flex;gap:7px;overflow:auto;margin:0 0 13px;padding-bottom:3px}
+button,.tab{border:0;border-radius:12px;padding:11px 13px;font:inherit;font-weight:680;cursor:pointer}
+.tab{background:white;color:var(--muted);white-space:nowrap;border:1px solid var(--line);font-size:13px}.tab.active{background:var(--navy);color:white}
+.panel{background:white;border:1px solid var(--line);border-radius:17px;padding:16px;margin-bottom:12px;box-shadow:0 2px 10px #0f172a08}
+h1{font-size:22px;margin:0 0 5px}h2{font-size:17px;margin:0 0 11px}h3{font-size:15px;margin:0 0 7px}
+.muted{color:var(--muted);font-size:12px;line-height:1.55}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+select,input,textarea{width:100%;border:1px solid var(--line);border-radius:11px;padding:11px;font:inherit;background:white;color:var(--ink)}
+textarea{min-height:75px;resize:vertical}.field{margin:10px 0}.field label{display:block;font-size:12px;font-weight:750;margin-bottom:5px}
+.primary{background:var(--blue);color:white}.dark{background:var(--navy);color:white}.soft{background:var(--sky);color:#1d4ed8}.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}.plain{background:#f1f5f9;color:#334155}.warn{background:#fef3c7;color:#92400e}
+button:disabled{opacity:.4;cursor:not-allowed}
+.hidden{display:none!important}.pill{font-size:11px;background:#f1f5f9;border-radius:99px;padding:4px 8px;color:#475569;display:inline-block}
+.notice{background:#fffbeb;border:1px solid #fde68a;color:#854d0e;padding:11px;border-radius:12px;font-size:12px;line-height:1.55;margin:10px 0}
+.korean{font-size:24px;line-height:1.45;font-weight:820;margin:17px 0}.english{font-size:20px;line-height:1.5;font-weight:760;color:#1d4ed8;margin:10px 0}
+.progress{height:7px;background:#e2e8f0;border-radius:20px;overflow:hidden;margin:10px 0}.progress>div{height:100%;background:#2563eb;width:0}
+.chat{display:flex;flex-direction:column;gap:10px;margin:13px 0}.bubble{max-width:91%;padding:12px 13px;border-radius:15px;line-height:1.5;font-size:14px;white-space:pre-wrap}.ai{background:#f1f5f9;align-self:flex-start;border-bottom-left-radius:4px}.me{background:#dbeafe;align-self:flex-end;border-bottom-right-radius:4px}.feedback{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:13px;padding:11px;font-size:13px;line-height:1.55}
+.item{border-top:1px solid var(--line);padding:12px 0}.item:first-child{border-top:0}.item strong{display:block}.stat{font-size:24px;font-weight:850}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tagrow{display:flex;gap:5px;flex-wrap:wrap;margin:7px 0}.smallbtn{padding:7px 9px;font-size:12px}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:14px}
+@media(min-width:640px){main{padding:20px 18px 50px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.korean{font-size:29px}}
 </style>
 </head>
 <body>
-<header><div class="brand">🗣️ SpeakLoop</div><div class="tag">문장으로 익히는 실전 영어 회화</div></header>
+<header><div class="brand">🗣️ SpeakLoop <span style="font-size:12px;font-weight:600;color:#bfdbfe">2.0</span></div><div class="tag">문장 구조 · 표현의 뉘앙스 · 실전 대화</div></header>
 <main>
-  <nav class="tabs">
-    <button class="tab active" data-tab="study">말하기 연습</button>
-    <button class="tab" data-tab="library">문장 보관함</button>
-    <button class="tab" data-tab="add">문장 추가</button>
-    <button class="tab" data-tab="stats">학습 현황</button>
-  </nav>
+<nav class="tabs">
+<button class="tab active" data-tab="study">말하기</button>
+<button class="tab" data-tab="roleplay">상황극</button>
+<button class="tab" data-tab="create">AI 문장 만들기</button>
+<button class="tab" data-tab="library">보관함</button>
+<button class="tab" data-tab="stats">학습 분석</button>
+</nav>
 
-  <section id="study">
-    <div class="panel">
-      <div class="row" style="justify-content:space-between">
-        <div><h1>말하기 연습</h1><div class="muted">한국어를 보고 영어로 먼저 말해 보세요.</div></div>
-        <span class="pill" id="deckCount">0문장</span>
-      </div>
-      <div class="field"><label for="studyCategory">학습 카테고리</label><select id="studyCategory"></select></div>
-      <div class="row" style="justify-content:space-between"><span class="muted" id="position">준비 중</span><span class="muted" id="knownCount">암기 완료 0개</span></div>
-      <div class="progress"><div id="progressBar"></div></div>
-      <div class="panel" style="background:#f8fafc;border:0;margin:16px 0">
-        <div class="muted">이 문장을 영어로 말해 보세요</div>
-        <div class="card-korean" id="prompt">문장을 불러오는 중...</div>
-        <div class="muted" id="hint"></div>
-        <div id="answerArea" class="hidden">
-          <div class="answer" id="answer"></div>
-          <div class="muted" id="exampleNote"></div>
-        </div>
-      </div>
-      <div class="row">
-        <button class="primary" id="revealBtn">정답 보기</button>
-        <button class="soft" id="listenBtn" disabled>🔊 영어 듣기</button>
-        <button class="plain" id="micBtn" disabled>🎙️ 발음 확인</button>
-      </div>
-      <div id="speechResult" class="muted" style="margin-top:10px"></div>
-      <div class="row" style="margin-top:16px">
-        <button class="good" id="knownBtn" disabled>외웠어요 ✓</button>
-        <button class="bad" id="againBtn" disabled>다시 복습</button>
-        <button class="plain" id="nextBtn">다음 문장 →</button>
-      </div>
-    </div>
-    <div class="notice">발음 확인은 브라우저의 음성 인식 기능을 사용합니다. Android Chrome에서 가장 잘 작동하며, 지원되지 않는 기기에서는 직접 말한 뒤 정답을 확인하는 방식으로 연습할 수 있어요.</div>
-  </section>
+<section id="study">
+<div class="panel">
+<div class="row" style="justify-content:space-between"><div><h1>말하기 연습</h1><div class="muted">정답을 보기 전에 먼저 말해 보세요.</div></div><span class="pill" id="deckCount">0문장</span></div>
+<div class="grid2">
+<div class="field"><label>카테고리</label><select id="studyCategory"></select></div>
+<div class="field"><label>난이도</label><select id="studyLevel"><option value="all">전체</option><option>초급</option><option>중급</option><option>고급</option></select></div>
+</div>
+<div class="row" style="justify-content:space-between"><span class="muted" id="position">준비 중</span><span class="muted" id="knownCount"></span></div><div class="progress"><div id="progressBar"></div></div>
+<div class="panel" style="background:#f8fafc;border:0;margin:12px 0">
+<div class="muted">한국어 상황</div><div class="korean" id="prompt">불러오는 중…</div><div class="muted" id="hint"></div>
+<div id="answerArea" class="hidden"><div class="english" id="answer"></div><div class="muted" id="structure"></div><div id="nuance"></div><div id="alternatives"></div></div>
+</div>
+<div class="field"><label>내가 말한 영어 (음성 또는 직접 입력)</label><textarea id="myAttempt" placeholder="영어로 먼저 말하거나 여기에 입력하세요."></textarea></div>
+<div class="row"><button class="soft" id="micBtn">🎙️ 말하기</button><button class="primary" id="checkBtn">내 답 확인</button><button class="plain" id="revealBtn">정답 보기</button></div>
+<div id="feedbackBox" class="feedback hidden" style="margin-top:10px"></div>
+<div class="row" style="margin-top:12px"><button class="plain" id="listenBtn" disabled>🔊 원어민식 듣기</button><button class="good" id="knownBtn" disabled>외웠어요 ✓</button><button class="bad" id="againBtn" disabled>다시 복습</button><button class="dark" id="nextBtn">다음 →</button></div>
+</div>
+<div class="notice">발음 확인은 브라우저 음성 인식 결과를 참고하는 기능이며, 전문적인 음소·억양 평가와는 달라요. 마이크는 Android Chrome에서 가장 잘 작동합니다.</div>
+</section>
 
-  <section id="library" class="hidden">
-    <div class="panel">
-      <h1>문장 보관함</h1><div class="muted">카테고리별로 저장된 문장을 확인하고 관리하세요.</div>
-      <div class="field"><label for="libraryCategory">카테고리</label><select id="libraryCategory"></select></div>
-      <div id="sentenceList"></div>
-      <div class="row"><button class="plain" id="exportBtn">문장 백업 내보내기</button><button class="plain" id="importBtn">백업 가져오기</button><input id="importFile" type="file" accept="application/json" class="hidden"></div>
-    </div>
-  </section>
+<section id="roleplay" class="hidden">
+<div class="panel">
+<h1>AI 상황극</h1><div class="muted">간단한 말풍선 대화로 실제 상황을 연습합니다. 대화 중간 피드백과 종료 후 복습을 제공합니다.</div>
+<div class="grid2">
+<div class="field"><label>상황 선택</label><select id="scenario">
+<option value="hotel">호텔 체크인</option><option value="restaurant">미국 식당에서 주문</option><option value="wedding">미국 결혼식에서 대화</option><option value="interview">금융권 면접</option><option value="pe">PE 투자 검토 미팅</option><option value="dd">M&A 실사 미팅</option><option value="ic">투자위원회 발표</option>
+</select></div>
+<div class="field"><label>난이도</label><select id="roleLevel"><option>초급</option><option selected>중급</option><option>고급</option></select></div>
+</div>
+<div class="row"><button class="primary" id="startRole">상황극 시작</button><button class="plain" id="endRole" disabled>대화 종료 및 총평</button></div>
+<div id="roleMeta" class="muted" style="margin-top:9px"></div>
+<div class="chat" id="chatLog"><div class="muted">상황과 난이도를 선택하고 시작을 눌러 주세요.</div></div>
+<div class="field"><label>내 대답</label><textarea id="roleInput" placeholder="영어로 대답해 보세요." disabled></textarea></div>
+<div class="row"><button class="soft" id="roleMic" disabled>🎙️ 음성 입력</button><button class="primary" id="sendRole" disabled>대답 보내기</button></div>
+<div id="roleFeedback" class="feedback hidden" style="margin-top:10px"></div>
+</div>
+<div class="notice">현재 기본 버전의 상황극은 내장된 대화 흐름과 피드백 규칙으로 작동하는 체험 모드입니다. 자유로운 AI 대화·정교한 개인별 분석을 완성하려면 보안 백엔드와 AI API 연결이 추가로 필요합니다.</div>
+</section>
 
-  <section id="add" class="hidden">
-    <div class="panel">
-      <h1>새 문장 추가</h1><div class="muted">실제로 말하고 싶은 표현을 직접 모아 보세요.</div>
-      <div class="field"><label for="newCategory">카테고리</label><input id="newCategory" list="categoryOptions" value="식당" placeholder="예: 식당, 공항, 호텔"><datalist id="categoryOptions"></datalist></div>
-      <div class="field"><label for="newEnglish">영어 문장</label><textarea id="newEnglish" placeholder="Could I get a rice dish?"></textarea></div>
-      <div class="field"><label for="newKorean">한국어 뜻</label><textarea id="newKorean" placeholder="밥 요리 하나 주문할 수 있을까요?"></textarea></div>
-      <div class="field"><label for="newNote">상황 / 메모 (선택)</label><input id="newNote" placeholder="메뉴를 주문할 때"></div>
-      <button class="primary" id="saveSentence">문장 저장하기</button>
-      <div id="saveMessage" class="muted" style="margin-top:10px"></div>
-    </div>
-  </section>
+<section id="create" class="hidden">
+<div class="panel">
+<h1>문장 묶음 만들기</h1><div class="muted">상황과 문장 수를 고르면 여러 문장을 한꺼번에 생성하고 저장할 수 있어요.</div>
+<div class="grid2">
+<div class="field"><label>언어</label><select id="language"><option value="en">영어</option><option value="zh">중국어 보통화 (간체)</option><option value="yue">광둥어 (번체·Jyutping은 추후 확장)</option></select></div>
+<div class="field"><label>상황 / 카테고리</label><select id="topic"><option>식당 주문</option><option>호텔</option><option>공항</option><option>일상 대화</option><option>직장</option><option>면접</option><option>IB 업무</option><option>PE 투자 검토</option><option>M&A 협상</option><option>미국 결혼식</option></select></div>
+</div>
+<div class="grid2">
+<div class="field"><label>생성할 문장 수</label><select id="quantity"><option>12</option><option selected>24</option><option>50</option><option>100</option></select></div>
+<div class="field"><label>난이도 구성</label><select id="mix"><option value="balanced">초급·중급·고급 균형</option><option value="beginner">초급 중심</option><option value="intermediate">중급 중심</option><option value="advanced">고급 중심</option></select></div>
+</div>
+<div class="field"><label>추가 요청 (선택)</label><textarea id="extraPrompt" placeholder="예: 정중한 표현 위주, 미국 현지에서 자주 쓰는 표현, 재무 실사 질문 중심"></textarea></div>
+<button class="primary" id="generateBtn">문장 묶음 만들기</button>
+<div id="generationNote" class="muted" style="margin-top:9px"></div>
+<div id="preview"></div>
+</div>
+<div class="panel">
+<h2>직접 문장 여러 개 붙여넣기</h2><div class="muted">한 줄에 영어 문장 | 한국어 뜻 형식으로 입력하면 한 번에 추가할 수 있어요.</div>
+<div class="field"><label>카테고리</label><input id="bulkCategory" value="내 문장 묶음"></div>
+<div class="field"><label>문장 목록</label><textarea id="bulkText" rows="5" placeholder="Could I get some water? | 물 좀 주실래요?&#10;Would you mind bringing us the menu? | 메뉴판을 가져다주시겠어요?"></textarea></div>
+<button class="soft" id="bulkSave">여러 문장 한 번에 저장</button>
+</div>
+<div class="notice">중요: AI API가 연결되지 않은 상태에서는 내장 예문 템플릿을 조합하는 데모 생성기가 작동합니다. 실시간으로 새 문장을 자유롭게 만드는 AI 생성은 보안 서버 연결 후 활성화됩니다.</div>
+</section>
 
-  <section id="stats" class="hidden">
-    <div class="panel">
-      <h1>학습 현황</h1>
-      <div class="grid2">
-        <div><div class="muted">전체 문장</div><div class="stat" id="totalStat">0</div></div>
-        <div><div class="muted">외운 문장</div><div class="stat" id="masteredStat">0</div></div>
-      </div>
-      <div class="progress"><div id="masteredBar"></div></div>
-      <div class="muted" id="statsText"></div>
-    </div>
-    <div class="panel"><h2>카테고리별 문장 수</h2><div id="categoryStats"></div></div>
-    <div class="panel"><h2>데이터 관리</h2><p class="muted">문장은 이 기기의 브라우저에 저장됩니다. 브라우저 데이터 삭제나 기기 변경에 대비해 정기적으로 백업을 내보내세요.</p><button class="plain" id="exportBtn2">전체 문장 백업</button></div>
-  </section>
-  <footer>SpeakLoop · 개인 학습용 · 데이터는 기본적으로 이 기기에 저장됩니다.</footer>
+<section id="library" class="hidden">
+<div class="panel"><h1>문장 보관함</h1><div class="grid2"><div class="field"><label>카테고리</label><select id="libraryCategory"></select></div><div class="field"><label>난이도</label><select id="libraryLevel"><option value="all">전체</option><option>초급</option><option>중급</option><option>고급</option></select></div></div><div id="sentenceList"></div>
+<div class="row"><button class="plain" id="exportBtn">백업 내보내기</button><button class="plain" id="importBtn">백업 가져오기</button><input id="importFile" type="file" accept="application/json" class="hidden"></div></div>
+</section>
+
+<section id="stats" class="hidden">
+<div class="panel"><h1>학습 분석</h1><div class="grid2"><div><div class="muted">전체 문장</div><div class="stat" id="totalStat">0</div></div><div><div class="muted">외운 문장</div><div class="stat" id="masteredStat">0</div></div></div><div class="progress"><div id="masteredBar"></div></div><div class="muted" id="statsText"></div></div>
+<div class="panel"><h2>반복해서 연습할 표현</h2><div id="weaknessList" class="muted">학습 기록이 쌓이면 여기에 약점이 표시됩니다.</div></div>
+<div class="panel"><h2>카테고리별 문장</h2><div id="categoryStats"></div><p class="muted">문장과 학습 기록은 이 기기의 브라우저에 저장됩니다. 기기를 바꾸거나 브라우저 데이터를 삭제하기 전에 백업하세요.</p></div>
+</section>
+<footer>SpeakLoop 2.0 · 개인 학습용 · 기본 데이터는 이 기기에 저장됩니다.</footer>
 </main>
 <script>
-const starter = [
-["식당","Could I get a rice dish?","밥 요리 하나 주문할 수 있을까요?","메뉴를 주문할 때"],
-["식당","Could I see the menu, please?","메뉴판을 볼 수 있을까요?","메뉴 요청"],
-["식당","What do you recommend?","어떤 메뉴를 추천하시나요?","추천 요청"],
-["식당","I'd like to order, please.","주문할게요.","주문 시작"],
-["식당","Could I have this without onions?","이 음식에서 양파를 빼 주실 수 있나요?","재료 빼기"],
-["식당","Can I get this to go?","이거 포장해 주실 수 있나요?","포장 요청"],
-["식당","Could we get some water?","물 좀 주실 수 있을까요?","물 요청"],
-["식당","Could I have the bill, please?","계산서 부탁드릴게요.","계산 요청"],
-["식당","Is service included?","봉사료가 포함되어 있나요?","요금 확인"],
-["식당","I'm allergic to peanuts.","저는 땅콩 알레르기가 있어요.","알레르기 설명"],
-["식당","Could you make it less spicy?","덜 맵게 해 주실 수 있나요?","맵기 조절"],
-["식당","Can we have separate checks?","각자 계산할 수 있을까요?","더치페이"],
-["식당","This isn't what I ordered.","제가 주문한 음식이 아닌데요.","주문 오류"],
-["식당","Everything was delicious.","모두 정말 맛있었어요.","식사 후"],
-["식당","Do you have any vegetarian options?","채식 메뉴가 있나요?","메뉴 확인"],
-["식당","Could I get another fork?","포크 하나 더 주실 수 있나요?","식기 요청"],
-["식당","How long will it take?","얼마나 걸릴까요?","대기 시간"],
-["식당","Could you pack the leftovers?","남은 음식 포장해 주실 수 있나요?","남은 음식 포장"],
-["식당","Is this dish very spicy?","이 요리는 많이 매운가요?","음식 설명"],
-["식당","We're ready to order.","주문할 준비됐어요.","주문 준비"],
-["식당","Could I have the sauce on the side?","소스를 따로 주실 수 있나요?","소스 요청"],
-["식당","Can I change my order?","주문을 변경할 수 있을까요?","주문 변경"],
-["식당","Do you take credit cards?","신용카드 받으시나요?","결제 수단"],
-["식당","Could you split this between two plates?","이걸 접시 두 개에 나눠 주실 수 있나요?","음식 나누기"]
-].map((x,i)=>({id:"s"+i,category:x[0],english:x[1],korean:x[2],note:x[3],mastered:false,review:0}));
-
-let sentences;
-try{sentences=JSON.parse(localStorage.getItem("speakloop_sentences"))||starter.slice()}catch{sentences=starter.slice()}
-let queue=[], index=0, current=null, revealed=false;
+const legacyKey="speakloop_sentences", statsKey="speakloop_v2_attempts";
+const seed=[
+["식당 주문","Could I get a rice dish?","밥 요리 하나 주문할 수 있을까요?","초급","기본 조동사 의문문","식당에서 자연스럽고 정중한 요청. Could가 Can보다 조금 더 완곡하지만 Can도 무례하지 않아요.",["Can I get a rice dish?","I'd like a rice dish, please."]],
+["식당 주문","Could I get a rice dish that's popular here?","여기서 인기 있는 밥 요리를 주문할 수 있을까요?","중급","관계사절(that's popular here)이 rice dish를 수식","내가 받을 수 있는 것을 묻는 방식. 직원에게 직접 행동을 지시하지 않아 부드럽게 들려요.",["What's a popular rice dish here?"]],
+["식당 주문","Could I get a rice dish that's popular here, preferably something that isn't too spicy?","여기서 인기 있는 밥 요리 중 너무 맵지 않은 것으로 주문할 수 있을까요?","고급","관계사절 + preferably를 활용한 추가 조건","자연스러운 주문. 조건을 덧붙여 원하는 바를 구체화해요.",["I'd prefer something popular that isn't too spicy."]],
+["식당 주문","Could you bring us some water when you have a chance?","시간 괜찮으실 때 물 좀 가져다주시겠어요?","중급","when you have a chance: 시간 조건의 부사절","상대방의 행동을 요청하지만 완곡한 표현이 있어 정중해요.",["Would you mind bringing us some water?"]],
+["식당 주문","Bring me some water.","물 가져와.","초급","명령문","친밀한 관계가 아닌 직원에게는 무례하거나 명령조로 들릴 수 있어요. 실제 사용 권장 표현이 아닌 비교 학습용입니다.",["Could I get some water?"]],
+["호텔","I have a reservation under the name Kim.","Kim이라는 이름으로 예약했습니다.","초급","현재형 기본 문장","체크인에서 자연스럽고 중립적인 표현이에요.",["The reservation is under Kim."]],
+["호텔","Could I check in a little earlier if the room is ready?","방이 준비되어 있다면 조금 일찍 체크인할 수 있을까요?","중급","if 조건절","정중하고 현실적인 요청. 조기 체크인이 보장된다는 뜻은 아니에요.",["Would early check-in be possible?"]],
+["미국 결혼식","How do you know the couple?","신랑 신부와 어떻게 아는 사이세요?","초급","현재형 의문문","결혼식 피로연에서 자연스러운 스몰토크 질문이에요.",["Are you friends with the bride or groom?"]],
+["미국 결혼식","I used to work with the bride, so it's lovely to be here celebrating with her.","신부와 예전에 함께 일해서 오늘 축하 자리에 오게 되어 정말 기뻐요.","고급","used to + 동사, so 결과절","따뜻하고 자연스러운 자기소개. 개인적인 관계를 가볍게 설명해요.",["We worked together a few years ago."]],
+["PE 투자 검토","One concern is whether the company's recent revenue growth can be sustained.","한 가지 우려는 회사의 최근 매출 성장이 지속 가능하냐는 점입니다.","고급","whether 명사절 + 수동태","투자 검토 회의에서 전문적이고 신중한 표현. 단정 대신 검토할 쟁점을 제시해요.",["I'm concerned about the sustainability of revenue growth."]],
+["M&A 실사","Could you walk us through the assumptions behind your EBITDA forecast?","EBITDA 전망에 사용한 가정들을 설명해 주시겠습니까?","고급","Could you + 동사구 요청 + behind 전치사구","경영진/자문사에게 쓰기 좋은 정중한 실사 질문이에요.",["What assumptions underpin your EBITDA forecast?"]],
+["IB 업무","Would you be able to share the latest version of the financial model?","최신 재무 모델을 공유해 주실 수 있을까요?","중급","Would you be able to: 완곡한 요청","업무 이메일·회의에서 정중하고 전문적인 요청이에요.",["Could you send over the latest financial model?"]]
+].map((a,i)=>({id:"v2seed"+i,category:a[0],english:a[1],korean:a[2],level:a[3],structure:a[4],nuance:a[5],alternatives:a[6],note:a[4],mastered:false,review:0,source:"starter"}));
+let sentences=[];
+try{let old=JSON.parse(localStorage.getItem(legacyKey));sentences=Array.isArray(old)?old:[]}catch{}
+if(!sentences.length)sentences=seed.slice();
+sentences=sentences.map((s,i)=>({...s,level:s.level||"초급",structure:s.structure||"기본 문장 구조",nuance:s.nuance||"상황과 말투에 따라 정중함이 달라질 수 있어요.",alternatives:s.alternatives||[],id:s.id||("migrated"+i)}));
+let attempts=[];try{attempts=JSON.parse(localStorage.getItem(statsKey))||[]}catch{}
+let current=null,revealed=false,previewItems=[],roleState=null;
 const $=id=>document.getElementById(id);
-function save(){localStorage.setItem("speakloop_sentences",JSON.stringify(sentences));refreshAll()}
-function cats(){return [...new Set(sentences.map(s=>s.category))].sort((a,b)=>a.localeCompare(b,"ko"))}
-function fillSelect(el,includeAll=false){const old=el.value;el.innerHTML=(includeAll?'<option value="__all">전체 카테고리</option>':'')+cats().map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join("");if([...el.options].some(o=>o.value===old))el.value=old}
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function refreshAll(){fillSelect($("studyCategory"),true);fillSelect($("libraryCategory"),true);$("categoryOptions").innerHTML=cats().map(c=>`<option value="${esc(c)}">`).join("");$("deckCount").textContent=sentences.length+"문장";renderStudy();renderLibrary();renderStats()}
-function buildQueue(){let c=$("studyCategory").value;queue=sentences.filter(s=>c==="__all"||s.category===c);index=0;renderStudy()}
-function renderStudy(){
- let c=$("studyCategory").value||"__all";let deck=sentences.filter(s=>c==="__all"||s.category===c);
- if(!deck.length){current=null;$("prompt").textContent="이 카테고리에는 문장이 없어요."; $("position").textContent="0문장";$("progressBar").style.width="0";setControls(false);return}
- if(!current||!deck.some(s=>s.id===current.id))current=deck[Math.min(index,deck.length-1)];
- if(!current)current=deck[0];
- $("prompt").textContent=current.korean;$("hint").textContent=current.note||"";
- $("answer").textContent=current.english;$("exampleNote").textContent=current.category+" · "+(current.mastered?"암기 완료":"학습 중");
- $("answerArea").classList.toggle("hidden",!revealed);
- $("position").textContent=(deck.findIndex(s=>s.id===current.id)+1)+" / "+deck.length;
- $("knownCount").textContent="암기 완료 "+deck.filter(s=>s.mastered).length+"개";
- $("progressBar").style.width=((deck.filter(s=>s.mastered).length/deck.length)*100)+"%";
- setControls(true);$("listenBtn").disabled=!revealed;$("micBtn").disabled=!revealed;$("knownBtn").disabled=!revealed;$("againBtn").disabled=!revealed;
- $("speechResult").textContent="";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function save(){localStorage.setItem(legacyKey,JSON.stringify(sentences));localStorage.setItem(statsKey,JSON.stringify(attempts));refresh()}
+function categories(){return [...new Set(sentences.map(s=>s.category))].sort((a,b)=>a.localeCompare(b,"ko"))}
+function fill(el,all=true){let prev=el.value;el.innerHTML=(all?'<option value="all">전체 카테고리</option>':"")+categories().map(c=>`<option>${esc(c)}</option>`).join("");if([...el.options].some(o=>o.value===prev))el.value=prev}
+function filtered(){let c=$("studyCategory").value||"all",l=$("studyLevel").value;return sentences.filter(s=>(c==="all"||s.category===c)&&(l==="all"||s.level===l))}
+function refresh(){fill($("studyCategory"));fill($("libraryCategory"));$("deckCount").textContent=filtered().length+"문장";renderStudy();renderLibrary();renderStats()}
+function renderStudy(){let arr=filtered();if(!arr.length){$("prompt").textContent="이 조건에 맞는 문장이 없어요. 문장 묶음을 추가해 주세요.";current=null;$("position").textContent="0문장";return}
+if(!current||!arr.some(x=>x.id===current.id))current=arr[0];$("prompt").textContent=current.korean;$("hint").textContent=current.category+" · "+current.level+" · "+(current.note||"");$("answer").textContent=current.english;$("structure").textContent="문장 구조: "+(current.structure||"기본 구조");$("nuance").innerHTML=`<div class="item"><b>문화·뉘앙스</b><div class="muted">${esc(current.nuance||"상황과 말투에 따라 달라질 수 있어요.")}</div></div>`;
+$("alternatives").innerHTML=(current.alternatives||[]).length?`<div class="item"><b>다른 자연스러운 표현</b>${current.alternatives.map(x=>`<div class="muted" style="margin-top:5px">• ${esc(x)}</div>`).join("")}</div>`:"";
+$("answerArea").classList.toggle("hidden",!revealed);$("position").textContent=(arr.indexOf(current)+1)+" / "+arr.length;$("knownCount").textContent="암기 완료 "+arr.filter(x=>x.mastered).length+"개";$("progressBar").style.width=(arr.filter(x=>x.mastered).length/arr.length*100)+"%";
+$("listenBtn").disabled=!revealed;$("knownBtn").disabled=!revealed;$("againBtn").disabled=!revealed;
 }
-function setControls(on){$("revealBtn").disabled=!on;$("nextBtn").disabled=!on}
-function next(){let c=$("studyCategory").value;let deck=sentences.filter(s=>c==="__all"||s.category===c);if(!deck.length)return;let i=deck.findIndex(s=>s.id===current?.id);current=deck[(i+1)%deck.length];revealed=false;renderStudy()}
 function showAnswer(){revealed=true;renderStudy()}
-function say(text){if(!("speechSynthesis"in window)){alert("이 브라우저는 음성 재생을 지원하지 않아요.");return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(text);u.lang="en-US";u.rate=.88;speechSynthesis.speak(u)}
-function speakCheck(){
- const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
- if(!SR){$("speechResult").textContent="이 브라우저에서는 음성 인식이 지원되지 않아요. Chrome에서 다시 시도해 보세요.";return}
- const rec=new SR();rec.lang="en-US";rec.interimResults=false;rec.maxAlternatives=1;
- $("speechResult").textContent="듣고 있어요. 영어 문장을 말해 보세요…";
- rec.onresult=e=>{let said=e.results[0][0].transcript;let norm=x=>x.toLowerCase().replace(/[^a-z0-9\s']/g,"").replace(/\s+/g," ").trim();let a=norm(said),b=norm(current.english);let words=b.split(" "),matched=words.filter(w=>a.includes(w)).length;let pct=Math.round(matched/words.length*100);$("speechResult").textContent=`인식 결과: “${said}” · 핵심 단어 일치도 약 ${pct}% (발음 평가가 아닌 간단한 참고용이에요)`};
- rec.onerror=e=>$("speechResult").textContent="음성 인식 오류: "+e.error+" · 마이크 권한과 인터넷 연결을 확인해 주세요.";
- rec.start();
-}
-$("revealBtn").onclick=showAnswer;$("listenBtn").onclick=()=>current&&say(current.english);$("micBtn").onclick=speakCheck;
-$("nextBtn").onclick=next;
-$("knownBtn").onclick=()=>{if(current){current.mastered=true;save();next()}};
-$("againBtn").onclick=()=>{if(current){current.mastered=false;current.review=(current.review||0)+1;save();next()}};
-$("studyCategory").onchange=buildQueue;
-$("saveSentence").onclick=()=>{
- let category=$("newCategory").value.trim(),english=$("newEnglish").value.trim(),korean=$("newKorean").value.trim();
- if(!category||!english||!korean){$("saveMessage").textContent="카테고리, 영어 문장, 한국어 뜻을 모두 입력해 주세요.";return}
- sentences.push({id:"u"+Date.now(),category,english,korean,note:$("newNote").value.trim(),mastered:false,review:0});
- $("newEnglish").value="";$("newKorean").value="";$("newNote").value="";$("saveMessage").textContent="문장을 저장했어요.";save();
+function normalize(x){return x.toLowerCase().replace(/[^a-z0-9\s']/g,"").replace(/\s+/g," ").trim()}
+function compare(a,b){let A=normalize(a).split(" "),B=normalize(b).split(" ");if(!a.trim())return 0;let hit=B.filter(w=>A.includes(w)).length;return Math.round(hit/Math.max(B.length,1)*100)}
+function recordAttempt(text,score){attempts.push({text,score,category:current?.category,level:current?.level,time:Date.now()});if(attempts.length>500)attempts=attempts.slice(-500);localStorage.setItem(statsKey,JSON.stringify(attempts))}
+function checkAttempt(){if(!current)return;let said=$("myAttempt").value.trim();if(!said){$("feedbackBox").classList.remove("hidden");$("feedbackBox").textContent="먼저 영어로 답해 보거나 마이크 버튼으로 말해 주세요.";return}let score=compare(said,current.english);recordAttempt(said,score);let msg=score>=85?"핵심 표현이 잘 일치해요. 다만 이 수치는 텍스트 일치 참고값이지 발음 점수는 아니에요.":score>=50?"의미의 일부가 전달될 수 있지만 목표 문장과 차이가 있어요. 정답을 확인하고 다른 표현도 비교해 보세요.":"목표 문장과 차이가 커요. 문장 구조를 나눠서 다시 연습해 봅시다.";if(!revealed)showAnswer();$("feedbackBox").classList.remove("hidden");$("feedbackBox").innerHTML=`<b>텍스트 일치 참고값: ${score}%</b><br>${msg}<br><span class="muted">입력: ${esc(said)}</span>`;renderStats()}
+function next(){let arr=filtered();if(!arr.length)return;let i=arr.findIndex(x=>x.id===current?.id);current=arr[(i+1)%arr.length];revealed=false;$("myAttempt").value="";$("feedbackBox").classList.add("hidden");renderStudy()}
+function say(t,lang="en-US"){if(!speechSynthesis){alert("이 브라우저는 음성 재생을 지원하지 않아요.");return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=.9;speechSynthesis.speak(u)}
+function listenInto(target,lang="en-US"){let SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){alert("Chrome 등 음성 인식 지원 브라우저를 이용해 주세요.");return}let r=new SR();r.lang=lang;r.interimResults=false;r.maxAlternatives=1;r.onresult=e=>{target.value=(target.value+" "+e.results[0][0].transcript).trim()};r.onerror=e=>alert("음성 인식 오류: "+e.error);r.start()}
+$("studyCategory").onchange=()=>{current=null;revealed=false;renderStudy()};$("studyLevel").onchange=()=>{current=null;revealed=false;renderStudy()};$("revealBtn").onclick=showAnswer;$("checkBtn").onclick=checkAttempt;$("micBtn").onclick=()=>listenInto($("myAttempt"));$("listenBtn").onclick=()=>say(current.english);$("nextBtn").onclick=next;
+$("knownBtn").onclick=()=>{if(current){current.mastered=true;save();next()}};$("againBtn").onclick=()=>{if(current){current.mastered=false;current.review=(current.review||0)+1;save();next()}};
+
+const templates={
+"식당 주문":[["Could I get some water?","물 좀 주실래요?","초급","Could I + 동사원형 요청","내가 받을 수 있는 것을 묻는 자연스럽고 정중한 표현.",["Can I have some water?","Could you bring us some water?"]],["Could you recommend something that's popular with locals?","현지인들에게 인기 있는 메뉴를 추천해 주시겠어요?","중급","관계사절 that's popular with locals","직원에게 직접 요청하지만 Could와 의문문 형태로 완곡해요.",["What's popular with locals?"]],["I'd appreciate it if you could let me know whether any dishes contain peanuts.","땅콩이 들어간 요리가 있는지 알려주시면 감사하겠습니다.","고급","I'd appreciate it if + 가정법적 완곡 요청, whether 명사절","정중하고 다소 격식 있는 표현. 알레르기 상황에서는 구체적으로 확인하는 것이 좋아요.",["Could you tell me if any dishes contain peanuts?"]]],
+"호텔":[["I have a reservation.","예약했습니다.","초급","현재형 기본문","체크인에서 자연스러운 중립 표현.",["I'm checking in."]],["Could I leave my luggage here until check-in?","체크인 시간까지 짐을 맡길 수 있을까요?","중급","Could I + 동사원형, until 시간 부사구","정중하고 자연스러운 요청.",["Would it be possible to store my bags?"]],["If a room becomes available earlier, would you mind letting me know?","방이 일찍 준비되면 알려주실 수 있을까요?","고급","if 조건절 + would you mind 동명사","정중하고 부담을 줄이는 요청.",["Please let me know if early check-in becomes available."]]],
+"공항":[["Where is the check-in counter?","체크인 카운터가 어디인가요?","초급","Where 의문문","공항에서 자연스러운 질문.",["Could you tell me where the check-in counter is?"]],["Could you let me know whether my bag will be checked through to Hong Kong?","제 짐이 홍콩까지 연결 수속되는지 알려주시겠어요?","고급","whether 명사절","직원에게 쓰는 정중한 확인 표현.",["Will my bag be checked through to Hong Kong?"]]],
+"일상 대화":[["How was your weekend?","주말 어땠어요?","초급","과거형 의문문","가벼운 스몰토크에 자연스러워요.",["Did you have a good weekend?"]],["I've been meaning to ask how you got into this field.","어떻게 이 분야에 들어오게 됐는지 물어보고 싶었어요.","고급","현재완료진행 의미 + how 간접의문문","관심을 표현하는 자연스러운 대화체.",["How did you get into this field?"]]],
+"직장":[["Could you send me the file?","파일을 보내주시겠어요?","초급","Could you 요청문","업무에서 자연스럽고 정중해요.",["Would you mind sending me the file?"]],["I wanted to check whether there have been any updates since our last meeting.","지난 회의 이후 업데이트가 있었는지 확인하고 싶었습니다.","고급","whether 명사절 + 현재완료","회의나 이메일에서 부드럽고 전문적인 표현.",["Have there been any updates since we last met?"]]],
+"면접":[["I'm interested in this role.","이 직무에 관심이 있습니다.","초급","be interested in + 명사","면접에서 기본적이고 자연스러운 표현.",["This position really appeals to me."]],["What particularly interests me is the opportunity to work on complex transactions.","제가 특히 관심 있는 것은 복잡한 거래를 담당할 기회입니다.","고급","What 명사절 주어 + to부정사","금융권 면접에서 구체적인 동기를 표현해요.",["I'm especially drawn to the complexity of the transactions."]]],
+"IB 업무":[["I'll follow up by email.","이메일로 후속 연락드리겠습니다.","초급","will + 동사원형","업무상 간결하고 자연스러운 표현.",["I'll send a follow-up email."]],["Would you be able to circulate the revised presentation before the client call?","고객 통화 전에 수정된 프레젠테이션을 공유해 주실 수 있을까요?","고급","Would you be able to + 동사원형","동료에게 정중한 업무 요청.",["Could you send around the updated deck before the call?"]]],
+"PE 투자 검토":[["We need to understand the company's business model.","회사의 사업 모델을 이해해야 합니다.","초급","need to + 동사원형","투자 검토에서 기본적이고 명확한 표현.",["We should get a clear picture of how the business operates."]],["One concern is whether the company's recent revenue growth can be sustained.","한 가지 우려는 회사의 최근 매출 성장이 지속 가능한지 여부입니다.","고급","whether 명사절 + 수동태","투자 논의에서 신중하고 전문적인 표현.",["I'm concerned about the sustainability of recent revenue growth."]],["What downside protection do we have if the management team's growth assumptions prove overly optimistic?","경영진의 성장 가정이 지나치게 낙관적인 것으로 드러날 경우 어떤 하방 보호 장치가 있습니까?","고급","if 조건절 + prove 보어 구조","투자위원회에서 리스크를 검토하는 전문적 질문.",["How are we protected if growth falls short of management's forecast?"]]],
+"M&A 협상":[["We would like to discuss the purchase price.","매입 가격에 대해 논의하고 싶습니다.","초급","would like to + 동사원형","협상에서 직접적이지만 정중한 표현.",["We'd like to talk through valuation."]],["Could you help us understand the rationale behind the working capital adjustment?","운전자본 조정의 근거를 설명해 주시겠습니까?","고급","Could you 요청 + behind 전치사구","상대의 설명을 요청하는 전문적이고 정중한 질문.",["What is the rationale for the working capital adjustment?"]]],
+"미국 결혼식":[["How do you know the couple?","두 분과 어떻게 아는 사이세요?","초급","How 의문문","피로연에서 자연스러운 스몰토크.",["Are you friends with the bride or groom?"]],["The ceremony was beautiful, especially the vows.","예식이 정말 아름다웠어요. 특히 혼인 서약이요.","중급","especially로 구체화","따뜻하고 무난한 축하 대화.",["I loved the ceremony, especially their vows."]]]
 };
-function renderLibrary(){
- let c=$("libraryCategory").value||"__all";let arr=sentences.filter(s=>c==="__all"||s.category===c);
- $("sentenceList").innerHTML=arr.length?arr.map(s=>`<div class="list-item"><div class="row" style="justify-content:space-between"><strong>${esc(s.english)}</strong><span class="pill">${s.mastered?"암기 완료":"학습 중"}</span></div><small>${esc(s.korean)} · ${esc(s.category)}</small><div class="row" style="margin-top:8px"><button class="plain" data-edit="${s.id}">수정</button><button class="bad" data-delete="${s.id}">삭제</button></div></div>`).join(""):'<p class="muted">저장된 문장이 없습니다.</p>';
- $("sentenceList").querySelectorAll("[data-delete]").forEach(b=>b.onclick=()=>{if(confirm("이 문장을 삭제할까요?")){sentences=sentences.filter(s=>s.id!==b.dataset.delete);if(current?.id===b.dataset.delete)current=null;save()}});
- $("sentenceList").querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>{let s=sentences.find(x=>x.id===b.dataset.edit);let en=prompt("영어 문장",s.english);if(en===null)return;let ko=prompt("한국어 뜻",s.korean);if(ko===null)return;s.english=en.trim();s.korean=ko.trim();save()});
-}
-$("libraryCategory").onchange=renderLibrary;
-function renderStats(){
- let mastered=sentences.filter(s=>s.mastered).length,total=sentences.length;
- $("totalStat").textContent=total;$("masteredStat").textContent=mastered;$("masteredBar").style.width=(total?mastered/total*100:0)+"%";
- $("statsText").textContent=total?`전체 ${total}개 중 ${mastered}개를 외웠어요 (${Math.round(mastered/total*100)}%).`:"아직 문장이 없습니다.";
- $("categoryStats").innerHTML=cats().map(c=>{let a=sentences.filter(s=>s.category===c);return `<div class="list-item row" style="justify-content:space-between"><strong>${esc(c)}</strong><span>${a.filter(s=>s.mastered).length} / ${a.length}개 암기</span></div>`}).join("")||'<p class="muted">아직 카테고리가 없습니다.</p>';
-}
-function exportData(){let blob=new Blob([JSON.stringify(sentences,null,2)],{type:"application/json"});let a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="speakloop-backup.json";a.click();URL.revokeObjectURL(a.href)}
-$("exportBtn").onclick=exportData;$("exportBtn2").onclick=exportData;
-$("importBtn").onclick=()=>$("importFile").click();
-$("importFile").onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let data=JSON.parse(await f.text());if(!Array.isArray(data)||!data.every(s=>s.english&&s.korean&&s.category))throw Error();if(confirm("현재 문장에 백업 문장을 추가할까요?")){sentences.push(...data.map(s=>({...s,id:"i"+Date.now()+Math.random()})));save();alert("가져오기가 완료됐어요.")}}catch{alert("올바른 SpeakLoop 백업 파일이 아닙니다.")}e.target.value=""};
-document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));["study","library","add","stats"].forEach(id=>$(id).classList.toggle("hidden",id!==b.dataset.tab));if(b.dataset.tab==="library")renderLibrary();if(b.dataset.tab==="stats")renderStats()});
-if("serviceWorker"in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
-refreshAll();
+function generate(){let topic=$("topic").value,qty=+$("quantity").value,mix=$("mix").value,lang=$("language").value;let source=templates[topic]||templates["일상 대화"];let arr=[];
+for(let i=0;i<qty;i++){let a=source[i%source.length];let level=a[2];if(mix==="beginner")level=i%3===0?"중급": "초급";if(mix==="intermediate")level=i%3===0?"초급":"중급";if(mix==="advanced")level=i%3===0?"중급":"고급";
+let english=a[0],korean=a[1],nuance=a[4],structure=a[3];if(lang!=="en"){english=lang==="zh"?"（演示模式）"+a[1]:"（デモ用）"+a[1];korean=a[1];nuance="이 언어의 실제 문장·발음·문화 정보는 AI 연결 후 검증해 생성해야 합니다. 현재는 미리보기용입니다."}
+arr.push({id:"gen"+Date.now()+i,category:topic,english,korean,level,structure,nuance,alternatives:a[5]||[],note: $("extraPrompt").value.trim(),mastered:false,review:0,source:"demo"});}
+previewItems=arr;renderPreview();$("generationNote").textContent=`${qty}개 미리보기 생성 · ${topic} · ${lang==="en"?"영어":lang==="zh"?"중국어 데모":"광둥어 데모"}. 저장 전 내용을 확인하세요.`}
+function renderPreview(){let arr=previewItems;$("preview").innerHTML=`<div class="item"><div class="row" style="justify-content:space-between"><b>생성 미리보기 (${arr.length}개)</b><button class="good smallbtn" id="saveGenerated">전체 저장</button></div>${arr.slice(0,12).map(s=>`<div class="item"><span class="pill">${s.level}</span><b>${esc(s.english)}</b><div class="muted">${esc(s.korean)}</div><div class="muted">${esc(s.structure)}</div></div>`).join("")}${arr.length>12?`<div class="muted">나머지 ${arr.length-12}개는 같은 문장 세트를 반복 배치한 데모입니다. 실제 AI 연결 시 중복 없는 문장 생성으로 바뀝니다.</div>`:""}</div>`;
+$("saveGenerated").onclick=()=>{if(!previewItems.length)return;let all=previewItems.map((s,i)=>({...s,id:"g"+Date.now()+i}));sentences.push(...all);save();$("generationNote").textContent=`${all.length}개를 저장했어요. 총 ${sentences.length}문장입니다.`;previewItems=[];$("preview").innerHTML=""}}
+$("generateBtn").onclick=generate;
+$("bulkSave").onclick=()=>{let cat=$("bulkCategory").value.trim()||"내 문장 묶음";let lines=$("bulkText").value.split(/\n/).map(x=>x.trim()).filter(Boolean);let added=[];for(let line of lines){let p=line.split("|");if(p.length<2)continue;added.push({id:"bulk"+Date.now()+Math.random(),category:cat,english:p[0].trim(),korean:p.slice(1).join("|").trim(),level:"초급",structure:"직접 추가한 문장 · 구조 설명은 추후 보완",nuance:"사용 상황과 상대방에 맞는 정중함을 확인하세요.",alternatives:[],mastered:false,review:0})}if(!added.length){alert("영어 문장 | 한국어 뜻 형식으로 입력해 주세요.");return}sentences.push(...added);$("bulkText").value="";save();alert(added.length+"개 문장을 저장했어요.")};
+
+function renderLibrary(){let c=$("libraryCategory").value||"all",l=$("libraryLevel").value;let a=sentences.filter(s=>(c==="all"||s.category===c)&&(l==="all"||s.level===l));let pages=Math.ceil(a.length/100)||1;let page=+(window.libPage||1);if(page>pages)page=1;window.libPage=page;let show=a.slice((page-1)*100,page*100);
+$("sentenceList").innerHTML=`<div class="muted">${a.length}문장 · ${page}/${pages}페이지 (페이지당 최대 100개)</div>`+(show.length?show.map(s=>`<div class="item"><div class="row" style="justify-content:space-between"><b>${esc(s.english)}</b><span class="pill">${esc(s.level||"초급")}</span></div><div class="muted">${esc(s.korean)} · ${esc(s.category)}</div><div class="row" style="margin-top:7px"><button class="plain smallbtn" data-edit="${esc(s.id)}">수정</button><button class="bad smallbtn" data-del="${esc(s.id)}">삭제</button></div></div>`).join(""):"<div class='muted'>문장이 없습니다.</div>")+`<div class="row"><button class="plain smallbtn" id="prevPage" ${page<=1?"disabled":""}>이전</button><button class="plain smallbtn" id="nextPage" ${page>=pages?"disabled":""}>다음</button></div>`;
+$("prevPage").onclick=()=>{window.libPage=Math.max(1,page-1);renderLibrary()};$("nextPage").onclick=()=>{window.libPage=Math.min(pages,page+1);renderLibrary()};
+$("sentenceList").querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{if(confirm("삭제할까요?")){sentences=sentences.filter(s=>s.id!==b.dataset.del);save()}});
+$("sentenceList").querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>{let s=sentences.find(x=>x.id===b.dataset.edit);let en=prompt("영어 문장",s.english);if(en===null)return;let ko=prompt("한국어 뜻",s.korean);if(ko===null)return;s.english=en;s.korean=ko;save()})}
+$("libraryCategory").onchange=()=>{window.libPage=1;renderLibrary()};$("libraryLevel").onchange=()=>{window.libPage=1;renderLibrary()};
+function renderStats(){let n=sentences.length,m=sentences.filter(s=>s.mastered).length;$("totalStat").textContent=n;$("masteredStat").textContent=m;$("masteredBar").style.width=(n?m/n*100:0)+"%";$("statsText").textContent=n?`${n}개 중 ${m}개 암기 완료 (${Math.round(m/n*100)}%). 말하기 시도 ${attempts.length}회.`:"문장이 없습니다.";
+let avg=attempts.length?Math.round(attempts.reduce((a,x)=>a+x.score,0)/attempts.length):0;$("weaknessList").textContent=attempts.length?`최근 ${Math.min(20,attempts.length)}회 시도에서 텍스트 일치 참고값 평균 ${avg}%. 낮은 일치도 문장을 다시 연습하고, 문법·발음 평가는 별도로 확인하세요.`:"아직 학습 기록이 없습니다. 말하기 연습을 하면 기록이 쌓입니다.";
+$("categoryStats").innerHTML=categories().map(c=>`<div class="item row" style="justify-content:space-between"><b>${esc(c)}</b><span class="muted">${sentences.filter(s=>s.category===c).length}문장</span></div>`).join("")}
+function roleScenario(key,level){let bank={
+hotel:{role:"호텔 프런트 직원",open:"Good evening! Welcome to the hotel. Do you have a reservation?",next:["May I have the name on the reservation?","Would you prefer a room on a higher floor, subject to availability?","Is there anything else I can help you with?"],feedback:"체크인 상황에서는 예약자 이름과 요청 사항을 간결하고 정중하게 말하면 좋아요."},
+restaurant:{role:"식당 직원",open:"Hi there! Are you ready to order, or would you like a few more minutes?",next:["Of course. Would you like that with a side salad or fries?","Certainly. Do you have any dietary restrictions I should tell the kitchen about?","Would you like anything to drink?"] ,feedback:"주문에서는 Could I get… / I'd like…가 자연스럽고, 알레르기는 구체적으로 말하는 게 중요해요."},
+wedding:{role:"결혼식 하객",open:"Hi! I'm Alex. How do you know the bride and groom?",next:["That's lovely. Have you traveled far for the wedding?","The venue is beautiful, isn't it? Have you been here before?","It was great chatting with you. Would you like to join us for a photo?"] ,feedback:"결혼식 스몰토크는 상대와의 관계, 이동 거리, 예식에 대한 가벼운 칭찬이 무난한 주제예요."},
+interview:{role:"Investment Banking interviewer",open:"Thanks for coming in. Could you briefly walk me through your background and explain why you're interested in investment banking?",next:["Tell me about a transaction or company you've been following recently.","How would you explain the relationship between enterprise value and equity value?","What would you say is the biggest challenge facing this company?"] ,feedback:"면접에서는 결론을 먼저 말하고 근거와 예시를 덧붙이는 구조가 좋아요. 전문 용어는 정확하게 사용하세요."},
+pe:{role:"PE Investment Associate",open:"We're evaluating a potential acquisition. What are the key factors you would focus on before recommending an investment?",next:["How would you assess the sustainability of the company's EBITDA?","What downside risks could affect our expected returns?","How would you think about the appropriate entry valuation and exit multiple?"] ,feedback:"PE 논의에서는 수익의 질, 현금흐름, 성장 지속 가능성, 레버리지, 진입 밸류에이션과 엑시트 가정을 연결해 답변하면 좋아요."},
+dd:{role:"Sell-side M&A Advisor",open:"Thank you for joining. Could you walk us through the assumptions behind your latest financial forecast?",next:["Could you explain the main drivers of the working capital movements?","How much of the EBITDA improvement is expected to come from recurring cost savings?","What supporting documentation can you provide for these assumptions?"] ,feedback:"실사 질문은 공격적으로 들리지 않도록 Could you walk us through… / Could you help us understand…처럼 근거 설명을 요청하면 좋아요."},
+ic:{role:"Investment Committee Member",open:"Please summarize the investment thesis and explain why this is an attractive opportunity at the proposed valuation.",next:["What would have to go wrong for us to lose money on this deal?","How sensitive are our returns to the exit multiple and leverage assumptions?","What evidence supports your confidence in the management team's forecast?"] ,feedback:"투자위원회에서는 투자 논리, 핵심 리스크, 민감도, 완화 방안을 논리적으로 설명해야 해요."}
+};return bank[key]}
+function addBubble(who,text){let d=document.createElement("div");d.className="bubble "+(who==="me"?"me":"ai");d.textContent=(who==="me"?"나: ":""+(roleState?.role||"상대방")+": ")+text;$("chatLog").appendChild(d);d.scrollIntoView({block:"nearest"})}
+function startRole(){let key=$("scenario").value,level=$("roleLevel").value,b=roleScenario(key,level);roleState={...b,key,turn:0,role:b.role,answers:[]};$("chatLog").innerHTML="";$("roleMeta").textContent=`역할: ${b.role} · 난이도: ${level} · ${key==="pe"||key==="dd"||key==="ic"?"전문 금융 상황":"실전 회화"}`;addBubble("ai",b.open);$("roleInput").disabled=false;$("sendRole").disabled=false;$("roleMic").disabled=false;$("endRole").disabled=false;$("roleFeedback").classList.add("hidden")}
+function sendRole(){if(!roleState)return;let text=$("roleInput").value.trim();if(!text)return;addBubble("me",text);roleState.answers.push(text);let score=compare(text,"Could you explain the key reasons and provide an example?");let words=text.split(/\s+/).length;let note=words<5?"조금 더 길게 말해 보세요. 주장에 이유나 구체적인 예시를 덧붙이면 좋아요.":words<12?"핵심은 전달됐어요. 한 문장 더 붙여 근거를 설명해 보세요.":"답변을 충분히 확장했어요. 문법과 어휘를 다듬고 더 자연스러운 연결 표현을 사용해 보세요.";
+$("roleFeedback").classList.remove("hidden");$("roleFeedback").innerHTML=`<b>간단 피드백</b><br>${note}<br><span class="muted">대화 중 피드백은 기본 규칙 기반 참고이며, 정교한 AI 문법 평가가 아닙니다.</span>`;
+$("roleInput").value="";let next=roleState.next[Math.min(roleState.turn,roleState.next.length-1)];roleState.turn++;setTimeout(()=>addBubble("ai",next),180)}
+function endRole(){if(!roleState)return;let all=roleState.answers.join(" ");let wordCount=all.trim()?all.trim().split(/\s+/).length:0;$("roleFeedback").classList.remove("hidden");$("roleFeedback").innerHTML=`<b>상황극 총평</b><br>답변 ${roleState.answers.length}회 · 사용 단어 약 ${wordCount}개<br>${esc(roleState.feedback)}<br><br><b>다음 연습 팁</b><br>답변마다 주장 → 이유 → 구체적인 예시 순서로 말해 보세요. 전문 상황에서는 숫자·가정·리스크를 구체화하면 더 설득력 있어요.<br><span class="muted">이 총평은 현재 체험 버전의 일반 가이드입니다. 답변 전체를 문맥에 맞게 분석하는 AI 피드백은 API 연결 후 제공됩니다.</span>`;$("roleInput").disabled=true;$("sendRole").disabled=true;$("roleMic").disabled=true;$("endRole").disabled=true;roleState=null}
+$("startRole").onclick=startRole;$("sendRole").onclick=sendRole;$("endRole").onclick=endRole;$("roleMic").onclick=()=>listenInto($("roleInput"));
+function exportData(){let blob=new Blob([JSON.stringify({sentences,attempts},null,2)],{type:"application/json"});let a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="speakloop-backup.json";a.click();URL.revokeObjectURL(a.href)}
+$("exportBtn").onclick=exportData;$("importBtn").onclick=()=>$("importFile").click();$("importFile").onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let d=JSON.parse(await f.text());let arr=Array.isArray(d)?d:d.sentences;if(!Array.isArray(arr)||!arr.every(s=>s.english&&s.korean&&s.category))throw Error();if(confirm("백업 문장을 현재 보관함에 추가할까요?")){sentences.push(...arr.map((s,i)=>({...s,id:"imp"+Date.now()+i})));if(d.attempts)attempts.push(...d.attempts);save();alert("가져오기가 완료됐어요.")}}catch{alert("올바른 SpeakLoop 백업 파일이 아닙니다.")}e.target.value=""};
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));["study","roleplay","create","library","stats"].forEach(id=>$(id).classList.toggle("hidden",id!==b.dataset.tab));if(b.dataset.tab==="library")renderLibrary();if(b.dataset.tab==="stats")renderStats()});
+if("serviceWorker"in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
+refresh();
 </script>
 </body></html>
