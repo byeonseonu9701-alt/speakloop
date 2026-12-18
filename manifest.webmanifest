@@ -1,0 +1,10 @@
+{
+  "name": "SpeakLoop 영어 회화 암기",
+  "short_name": "SpeakLoop",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#172554",
+  "description": "한국어 문장을 보고 영어로 말하며 익히는 개인 회화 학습 앱",
+  "icons": []
+}
